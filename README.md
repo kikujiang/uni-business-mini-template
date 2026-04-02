@@ -1,0 +1,71 @@
+# uni-business-mini-template
+
+## 项目定位
+这是一个 **UniApp 纯业务型小程序最小模板**，用于快速复用：
+- 登录与会话
+- 工作台入口
+- list / detail / form 页面范式
+- 扫码与上传示例能力
+
+> 本仓库是模板，不是业务成品。
+
+## 开源许可与免责声明
+- 许可证：`LICENSE`（MIT）
+- 免责声明：`DISCLAIMER.md`
+
+使用前请先阅读免责声明，并自行完成安全、合规与生产化改造。
+
+## 最小目录
+```text
+src/
+  core/
+    request/
+    auth/
+    storage/
+  pages/
+    auth/login.vue
+    dashboard/index.vue
+    examples/
+      list-advanced.vue
+      detail-with-actions.vue
+      form-editable.vue
+      usage-stat-advanced.vue
+      inout-scan-list.vue
+      scan-detail.vue
+      settings-basic.vue
+      address-list-manage.vue
+pages/  # 仅兼容桥接壳（不新增业务）
+```
+
+## 最小模板路由
+主路由以 `src/pages/**` 为准：
+1. `src/pages/auth/login`
+2. `src/pages/dashboard/index`
+3. `src/pages/examples/list-advanced`
+4. `src/pages/examples/detail-with-actions`
+5. `src/pages/examples/form-editable`
+6. `src/pages/examples/usage-stat-advanced`
+7. `src/pages/examples/inout-scan-list`
+8. `src/pages/examples/scan-detail`
+9. `src/pages/examples/settings-basic`
+10. `src/pages/examples/address-list-manage`
+
+## 配置方式（baseURL 可直接替换）
+请求配置统一在：`config/request.js`
+
+默认使用占位值：
+- `__API_BASE_URL_LOCAL__`
+- `__API_BASE_URL_TEST__`
+- `__API_BASE_URL_STAGING__`
+- `__API_BASE_URL_PROD__`
+
+你只需替换这些占位值即可。
+
+## 扩展规则（新项目必须遵守）
+1. 只在 `src/pages/dashboard` 与 `src/pages/examples` 扩展页面。
+2. `pages/*` 仅保留兼容壳，不承载新业务逻辑。
+3. 请求统一走 `src/core/request`。
+4. 会话统一走 `src/core/auth`。
+
+## 发布前检查
+请执行：`docs/template-open-source-checklist.md`

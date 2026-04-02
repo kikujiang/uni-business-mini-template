@@ -1,0 +1,120 @@
+{
+  "pages": [
+    {
+      "path": "src/pages/auth/login",
+      "style": { "navigationBarTitleText": "登录", "navigationStyle": "custom" }
+    },
+    {
+      "path": "src/pages/dashboard/index",
+      "style": { "navigationBarTitleText": "工作台" }
+    },
+
+    {
+      "path": "src/pages/examples/list-advanced",
+      "style": { "navigationBarTitleText": "示例-列表" }
+    },
+    {
+      "path": "src/pages/examples/detail-with-actions",
+      "style": { "navigationBarTitleText": "示例-详情", "navigationStyle": "custom" }
+    },
+    {
+      "path": "src/pages/examples/form-editable",
+      "style": { "navigationBarTitleText": "示例-表单" }
+    },
+    {
+      "path": "src/pages/examples/usage-stat-advanced",
+      "style": { "navigationBarTitleText": "示例-高级统计", "navigationStyle": "custom" }
+    },
+    {
+      "path": "src/pages/examples/inout-scan-list",
+      "style": { "navigationBarTitleText": "示例-扫码出入库" }
+    },
+    {
+      "path": "src/pages/examples/scan-detail",
+      "style": { "navigationBarTitleText": "示例-扫码详情" }
+    },
+    {
+      "path": "src/pages/examples/settings-basic",
+      "style": { "navigationBarTitleText": "示例-设置入口" }
+    },
+    {
+      "path": "src/pages/examples/address-list-manage",
+      "style": { "navigationBarTitleText": "示例-列表管理" }
+    },
+
+    {
+      "path": "pages/login/login",
+      "style": { "navigationBarTitleText": "登录（兼容）", "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/index/index",
+      "style": { "navigationBarTitleText": "工作台（兼容）" }
+    },
+    {
+      "path": "pages/agent/index",
+      "style": { "navigationBarTitleText": "工作台（兼容）" }
+    },
+    {
+      "path": "pages/store/address/add",
+      "style": { "navigationBarTitleText": "示例-表单（兼容）" }
+    },
+    {
+      "path": "pages/store/stock/query",
+      "style": { "navigationBarTitleText": "示例-列表（兼容）" }
+    },
+    {
+      "path": "pages/store/stock/detail",
+      "style": { "navigationBarTitleText": "示例-详情（兼容）", "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/store/inout/in",
+      "style": { "navigationBarTitleText": "示例-扫码出入库（兼容）" }
+    },
+    {
+      "path": "pages/store/stock/stat",
+      "style": { "navigationBarTitleText": "示例-高级统计（兼容）", "navigationStyle": "custom" }
+    },
+    {
+      "path": "pages/store/settings/index",
+      "style": { "navigationBarTitleText": "示例-设置入口（兼容）" }
+    },
+    {
+      "path": "pages/store/address/index",
+      "style": { "navigationBarTitleText": "示例-列表管理（兼容）" }
+    },
+
+    {
+      "path": "pages/login/privacy",
+      "style": { "navigationBarTitleText": "隐私协议" }
+    },
+    {
+      "path": "pages/login/register",
+      "style": { "navigationBarTitleText": "注册账号" }
+    },
+    {
+      "path": "pages/login/change-password",
+      "style": { "navigationBarTitleText": "修改密码" }
+    },
+    {
+      "path": "pages/login/guide",
+      "style": { "navigationBarTitleText": "引导页", "navigationStyle": "custom" }
+    }
+  ],
+  "globalStyle": {
+    "navigationBarTextStyle": "black",
+    "navigationBarTitleText": "uni-business-mini-template",
+    "navigationBarBackgroundColor": "#F8F8F8",
+    "backgroundColor": "#F8F8F8"
+  },
+  "uniIdRouter": {},
+  "condition": {
+    "current": 0,
+    "list": [
+      {
+        "name": "",
+        "path": "",
+        "query": ""
+      }
+    ]
+  }
+}
