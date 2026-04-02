@@ -69,3 +69,19 @@ pages/  # 仅兼容桥接壳（不新增业务）
 
 ## 发布前检查
 请执行：`docs/template-open-source-checklist.md`
+
+## 最近更新
+
+- 2026-04-02：补齐模板维护规范（Issue/PR 模板、CHANGELOG）
+
+## 下个版本计划
+
+- 统一示例页面数据与接口 mock 说明
+- 增加环境配置与发布前检查文档
+- 优化模板初始化体验（最少配置可运行）
+
+## 任务入口
+
+- 功能建议：使用 `Feature request`
+- 缺陷反馈：使用 `Bug report`
+- 代码合并：按 `Pull Request Template` 提交
